@@ -1,0 +1,88 @@
+{
+ "course": {
+  "title": "Project Basics",
+  "subtitle": "Example course",
+  "exam_name": "the Project Basics quiz (example)",
+  "storage_key": "project-basics-example",
+  "exam": {"questions": 10, "minutes": 15, "pass_pct": 70},
+  "exam_language": "English",
+  "translation": {"name": "Thai", "badge": "TH", "show": "แปลไทย", "hide": "ซ่อนคำแปล", "show_chapter": "แปลไทยทั้งบท"},
+  "footer": "Example course bundled with the study-app-builder skill. Everything is saved in this browser only.",
+  "first_step": "The words every later chapter uses",
+  "cards_intro": "Learn the key project terms."
+ },
+ "sets": [{"id": "P", "label": "Practice set", "desc": "Original questions written for this example"}],
+ "chapters": [
+  {"id": 1, "title": "Project fundamentals", "short": "Fundamentals", "weight": 60,
+   "intro": "What a project is and who is involved.",
+   "figures": ["lifecycle"],
+   "topics": [
+    {"code": "1.1", "title": "Projects and operations",
+     "points": ["Project: a temporary effort to create a unique result.", "Operations: ongoing, repeated work that keeps the business running."],
+     "points_tr": ["โครงการ (project): งานชั่วคราวที่สร้างผลลัพธ์เฉพาะ", "งานปฏิบัติการ (operations): งานประจำที่ทำซ้ำเพื่อให้ธุรกิจเดินต่อได้"]},
+    {"code": "1.2", "title": "People",
+     "points": ["Sponsor: provides funding and support.", "Project manager: leads the team to deliver the result."],
+     "points_tr": ["ผู้สนับสนุน (sponsor): ให้งบประมาณและการสนับสนุน", "ผู้จัดการโครงการ (project manager): นำทีมให้ส่งมอบผลลัพธ์"]}
+   ],
+   "recap": [{"head": "Remember", "points": ["Temporary + unique = project", "Sponsor pays, project manager leads"]}],
+   "recap_tr": [{"head": "จำไว้", "points": ["ชั่วคราว + เฉพาะ = โครงการ", "sponsor จ่ายเงิน, project manager นำทีม"]}]},
+  {"id": 2, "title": "Planning and control", "short": "Planning", "weight": 40,
+   "intro": "How scope, schedule and risks are managed.",
+   "topics": [
+    {"code": "2.1", "title": "Scope and schedule",
+     "points": ["Scope: the work that must be done, and only that work.", "Milestone: a significant point in the schedule, with zero duration."],
+     "points_tr": ["ขอบเขต (scope): งานที่ต้องทำ และเฉพาะงานนั้น", "หมุดหมาย (milestone): จุดสำคัญในตารางเวลา ไม่มีระยะเวลา"]},
+    {"code": "2.2", "title": "Risk",
+     "points": ["Risk: an uncertain event that would affect objectives if it happened."],
+     "points_tr": ["ความเสี่ยง (risk): เหตุการณ์ไม่แน่นอนที่จะกระทบเป้าหมายหากเกิดขึ้น"]}
+   ]}
+ ],
+ "sections": {
+  "1.1.1": {"title": "Project", "definitions": [["Project", "a temporary effort undertaken to create a unique product, service or result."]], "notes": ["Ends when its objectives are met or it is stopped."], "figure": "lifecycle", "tr": ["โครงการ (project): งานชั่วคราวเพื่อสร้างผลลัพธ์เฉพาะ จบเมื่อบรรลุเป้าหมายหรือถูกยกเลิก"]},
+  "1.2.1": {"title": "Roles", "definitions": [["Sponsor", "the person who provides resources and support and is accountable for enabling success."]], "notes": []},
+  "2.2.1": {"title": "Risk", "definitions": [["Risk", "an uncertain event or condition that, if it occurs, affects one or more objectives."]], "notes": ["Risks can be threats or opportunities."]}
+ },
+ "figures": {
+  "lifecycle": {"file": "figures/lifecycle.png", "caption": "Project life cycle",
+   "explain": "Projects move from initiating to planning, executing and closing, while monitoring runs alongside.",
+   "explain_tr": "โครงการเริ่มจากการริเริ่ม วางแผน ดำเนินการ และปิดโครงการ โดยมีการติดตามควบคู่ไปตลอด"}
+ },
+ "glossary_tr": {"sponsor": "ผู้สนับสนุนโครงการ", "milestone": "หมุดหมาย", "scope": "ขอบเขตงาน"},
+ "confusables": [["Project vs operations", "Project = temporary, unique", "Operations = ongoing, repeated"]],
+ "cards": [
+  {"term": "Project", "definition": "A temporary effort to create a unique result.", "tr": "งานชั่วคราวเพื่อสร้างผลลัพธ์เฉพาะ", "chapter": 1, "section": "1.1.1"},
+  {"term": "Sponsor", "definition": "Provides resources and support for the project.", "tr": "ผู้ให้ทรัพยากรและการสนับสนุนโครงการ", "chapter": 1, "section": "1.2.1"},
+  {"term": "Milestone", "definition": "A significant point in the schedule, with zero duration.", "tr": "จุดสำคัญในตารางเวลา ไม่มีระยะเวลา", "chapter": 2},
+  {"term": "Risk", "definition": "An uncertain event that affects objectives if it occurs.", "tr": "เหตุการณ์ไม่แน่นอนที่กระทบเป้าหมายหากเกิดขึ้น", "chapter": 2, "section": "2.2.1"}
+ ],
+ "questions": [
+  {"id": "P1", "set": "P", "chapter": 1, "section": "1.1.1", "question": "Which BEST describes a project?",
+   "options": ["Ongoing work that keeps the business running", "A temporary effort to create a unique result", "A permanent team", "A yearly budget"], "answer": "B",
+   "explanation": "A project is temporary and creates something unique; ongoing repeated work is operations.",
+   "why": {"A": "That is operations.", "C": "Teams are a resource, not the effort itself.", "D": "A budget funds work; it is not the work."},
+   "tip": "Temporary + unique = project.", "hook": "Temporary + unique → project.",
+   "tr": {"question": "ข้อใดอธิบายโครงการ (project) ได้ดีที่สุด", "options": ["งานต่อเนื่องที่ทำให้ธุรกิจดำเนินไป", "งานชั่วคราวเพื่อสร้างผลลัพธ์เฉพาะ", "ทีมงานถาวร", "งบประมาณรายปี"],
+          "explanation": "โครงการเป็นงานชั่วคราวที่สร้างสิ่งเฉพาะ งานประจำที่ทำซ้ำคืองานปฏิบัติการ", "hook": "ชั่วคราว + เฉพาะ → โครงการ"}},
+  {"id": "P2", "set": "P", "chapter": 1, "section": "1.2.1", "question": "Who provides funding and support for a project?",
+   "options": ["Team member", "Sponsor", "Customer support agent", "Supplier"], "answer": 1,
+   "explanation": "The sponsor provides resources and support and is accountable for enabling success.",
+   "hook": "Money and support → sponsor.",
+   "tr": {"question": "ใครเป็นผู้ให้งบประมาณและการสนับสนุนโครงการ", "options": ["สมาชิกทีม", "ผู้สนับสนุน (sponsor)", "เจ้าหน้าที่บริการลูกค้า", "ผู้จัดหา (supplier)"], "hook": "เงินและการสนับสนุน → sponsor"}},
+  {"id": "P3", "set": "P", "chapter": 1, "section": "1.1.1", "question": "Which is an example of operations rather than a project?",
+   "options": ["Building a new website", "Moving to a new office", "Processing monthly payroll", "Launching a product"], "answer": 2,
+   "explanation": "Payroll repeats every month, so it is operations.", "hook": "Repeats every month → operations.",
+   "tr": {"question": "ข้อใดเป็นงานปฏิบัติการ (operations) ไม่ใช่โครงการ", "options": ["สร้างเว็บไซต์ใหม่", "ย้ายสำนักงาน", "ทำเงินเดือนประจำเดือน", "เปิดตัวสินค้า"], "hook": "ทำซ้ำทุกเดือน → operations"}},
+  {"id": "P4", "set": "P", "chapter": 2, "section": "2.2.1", "question": "What is a risk?",
+   "options": ["An issue that has already happened", "An uncertain event that would affect objectives", "A task on the schedule", "A signed contract"], "answer": 1,
+   "explanation": "A risk has not happened yet; once it happens it becomes an issue.", "hook": "Not happened yet → risk. Happened → issue.",
+   "tr": {"question": "ความเสี่ยง (risk) คืออะไร", "options": ["ปัญหาที่เกิดขึ้นแล้ว", "เหตุการณ์ไม่แน่นอนที่จะกระทบเป้าหมาย", "งานในตารางเวลา", "สัญญาที่ลงนามแล้ว"], "hook": "ยังไม่เกิด → risk, เกิดแล้ว → issue"}},
+  {"id": "P5", "set": "P", "chapter": 2, "question": "Which BEST describes a milestone?",
+   "options": ["A significant point in the schedule with zero duration", "The longest task", "The project budget", "A team meeting"], "answer": 0,
+   "explanation": "Milestones mark significant points and take no time themselves.", "hook": "Zero duration → milestone.",
+   "tr": {"question": "ข้อใดอธิบายหมุดหมาย (milestone) ได้ดีที่สุด", "options": ["จุดสำคัญในตารางเวลาที่ไม่มีระยะเวลา", "งานที่ยาวที่สุด", "งบประมาณโครงการ", "การประชุมทีม"], "hook": "ไม่มีระยะเวลา → milestone"}},
+  {"id": "P6", "set": "P", "chapter": 2, "question": "Scope describes…",
+   "options": ["only the work that must be done", "every idea anyone suggests", "the office location", "the sponsor's salary"], "answer": 0,
+   "explanation": "Scope is the required work and only that work.", "hook": "Required work, nothing extra → scope.",
+   "tr": {"question": "ขอบเขต (scope) อธิบายถึง…", "options": ["เฉพาะงานที่ต้องทำ", "ทุกไอเดียที่มีคนเสนอ", "ที่ตั้งสำนักงาน", "เงินเดือนของ sponsor"], "hook": "งานที่ต้องทำ ไม่มีส่วนเกิน → scope"}}
+ ]
+}
