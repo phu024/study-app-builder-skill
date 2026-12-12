@@ -2,7 +2,7 @@
 
 A Claude skill that turns a syllabus and a question bank into an **offline, single-file HTML study app**. The app works on desktop and phone, and saves progress in the browser.
 
-It was first built for ITIL Foundation v5 for a Thai learner taking an English exam. Everything course-specific lives in one `course.json` file, so the same app works for any exam.
+Everything course-specific lives in one `course.json` file, so the same app works for any exam. There is also an optional translation layer for learners whose exam is in another language.
 
 ## What the app does
 

@@ -5,7 +5,7 @@ description: Build an offline, single-file HTML study app for any certification 
 
 # Study app builder
 
-Builds one self-contained HTML file that works offline, on desktop and phone, with progress saved in the browser. The first version was made for ITIL Foundation v5 for a Thai learner taking an English exam. Everything course-specific now lives in one `course.json` file. `assets/template.html` holds the app and `scripts/build_app.py` puts the two together.
+Builds one self-contained HTML file that works offline, on desktop and phone, with progress saved in the browser. It was designed with a Thai learner preparing for an English-language exam, which is where the translation rules below come from. Everything course-specific now lives in one `course.json` file. `assets/template.html` holds the app and `scripts/build_app.py` puts the two together.
 
 ## What the learner gets
 

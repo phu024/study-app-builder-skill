@@ -8,10 +8,10 @@ Fields marked *(optional)* can be left out. "tr" always means a translation into
 
 ```json
 "course": {
-  "title": "ITIL Foundation v5",              // sidebar and browser tab
+  "title": "Cloud Fundamentals",             // sidebar and browser tab
   "subtitle": "Study app",                    // (optional) under the title
-  "exam_name": "ITIL Foundation (Version 5)", // "Prepare for …" on the home page
-  "storage_key": "itil5-study",               // lowercase-dashes; keeps each course's saved progress separate. Never change it after people start using the app, or their progress disappears
+  "exam_name": "the Cloud Fundamentals exam", // "Prepare for …" on the home page
+  "storage_key": "cloud-fundamentals",        // lowercase-dashes; keeps each course's saved progress separate. Never change it after people start using the app, or their progress disappears
   "exam": {
     "questions": 40, "minutes": 60, "pass_pct": 65,
     "extra_time_note": "If English is not your native language you can request 25% extra time."  // (optional)
@@ -19,7 +19,7 @@ Fields marked *(optional)* can be left out. "tr" always means a translation into
   "blueprint_note": "40% recall and 60% understanding",   // (optional) shown with the chapter weights
   "exam_language": "English",                              // the language the real exam is in
   "translation": {"name": "Thai", "badge": "TH", "show": "แปลไทย", "hide": "ซ่อนคำแปล", "show_chapter": "แปลไทยทั้งบท"},
-  "figure_source": "ITIL Foundation Quick Reference Guide", // (optional) appended to every figure caption
+  "figure_source": "Official study guide", // (optional) appended to every figure caption
   "footer": "Definitions © the exam body, for personal study.", // (optional) home page footer, plain text
   "first_step": "The vocabulary every other chapter builds on", // (optional) hint for chapter 1
   "cards_intro": "Learn the official definitions.",          // (optional) flashcards page
